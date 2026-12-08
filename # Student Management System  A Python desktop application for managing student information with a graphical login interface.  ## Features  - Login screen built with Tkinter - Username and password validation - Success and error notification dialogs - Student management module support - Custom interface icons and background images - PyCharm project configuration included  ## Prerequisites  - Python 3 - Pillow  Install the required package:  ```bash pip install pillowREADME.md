@@ -1,6 +1,6 @@
 # Student Management System
 
-A Python desktop application for managing student information with a graphical login interface.
+A Python desktop application for managing student information with a graphical login interface
 
 ## Features
 
